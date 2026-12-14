@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+# Jangan unggah data penjualan (berisi nama & alamat outlet) ke repo publik
+*.txt
+!requirements.txt
+*.csv
+*.xlsx
+*.xls
